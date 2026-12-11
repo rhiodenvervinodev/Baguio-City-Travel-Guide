@@ -1,1 +1,0 @@
-# Baguio-City-Travel-Guide
