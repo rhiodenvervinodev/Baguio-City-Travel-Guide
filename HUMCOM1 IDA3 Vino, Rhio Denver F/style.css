@@ -1,0 +1,342 @@
+
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #eeeeee;
+    color: white;
+}
+
+section {
+    padding: 35px 5%;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes zoomIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+/* LOGIN PAGE */
+.hero {
+    min-height: 100vh;
+    background-image: url("Baguio City Travel Guide.jpg");
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-links {
+    text-align: right;
+    padding: 15px;
+    animation: slideDown 1s ease;
+}
+
+.top-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.main-title {
+    background: #137849;
+    width: 80%;
+    margin: 50px auto 35px;
+    padding: 20px;
+    text-align: left;
+    animation: zoomIn 1s ease;
+}
+
+.main-title h1 { font-size: 35px; }
+
+/* LOGIN FORM */
+.login-box {
+    background: #137849;
+    width: 290px;
+    padding: 18px;
+    margin: auto;
+    animation: fadeIn 1.3s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.login-box input {
+    width: 160px;
+    padding: 7px;
+    margin: 5px;
+    border: none;
+}
+
+.login-box label {
+    display: inline-block;
+    width: 65px;
+    font-size: 12px;
+    text-align: left;
+}
+
+.login-box button {
+    background: white;
+    color: #137849;
+    border: none;
+    padding: 10px 35px;
+    margin-top: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: #dddddd;
+    transform: scale(1.08);
+}
+
+/* WEBSITE HIDDEN UNTIL LOGIN */
+
+
+/* WELCOME BACK */
+.welcome {
+    background-image: url("Baguio City Travel Guide.jpg");
+    min-height: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome h2 {
+    background: #137849;
+    padding: 20px 30px;
+    animation: zoomIn 1s ease;
+}
+
+/* NAVIGATION */
+nav {
+    background: #137849;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #075b35;
+    transform: translateY(-4px);
+}
+
+/* CARDS */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    color: #137849;
+    width: 30%;
+    min-width: 180px;
+    border: 2px solid #137849;
+    overflow: hidden;
+    animation: fadeIn 1s ease;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.35);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.card:hover img { transform: scale(1.08); }
+
+.card h3 {
+    background: #137849;
+    color: white;
+    padding: 10px;
+    font-size: 15px;
+}
+
+.card p {
+    padding: 10px;
+    font-size: 13px;
+}
+
+/* DESTINATIONS BACKGROUND */
+.destinations { background-image: url("Baguio City Travel Guide (1).jpg"); }
+
+.section-title {
+    font-size: 25px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px black;
+    animation: slideDown 1s ease;
+}
+
+/* BANNER */
+.banner {
+    background: #137849;
+    margin: 30px auto 0;
+    padding: 20px;
+    max-width: 600px;
+    animation: zoomIn 1s ease;
+}
+
+/* BUTTONS */
+.next-button {
+    display: inline-block;
+    background: #137849;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 15px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.next-button:hover {
+    background: #075b35;
+    transform: translateX(8px);
+}
+
+/* FOOD BACKGROUND */
+.food { background-image: url("Baguio City Travel Guide (2).jpg"); }
+
+/* ACCOMMODATIONS BACKGROUND */
+.accommodations { background-image: url("Baguio City Travel Guide (5).jpg"); }
+
+.accommodations .card img { height: 150px; }
+
+/* ABOUT BACKGROUND */
+.about {
+    background-color: #10583f;
+    background-image: url("Baguio City Travel Guide (4).jpg");
+    min-height: 380px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.about p {
+    max-width: 900px;
+    margin: 40px auto;
+    line-height: 1.7;
+    font-family: Arial, sans-serif;
+}
+
+/* FOOTER */
+footer {
+    background: #137849;
+    padding: 15px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* LOGOUT BUTTON */
+.logout {
+    background: #075b35;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.logout:hover { background: #093e28; }
+
+/* RESPONSIVE */
+@media(max-width: 600px) {
+    .main-title { width: 95%; }
+    .main-title h1 { font-size: 25px; }
+    .card { width: 90%; }
+    nav { flex-direction: column; }
+    .hero { min-height: 100vh; }
+}
+
+/* LOGIN VIDEO BACKGROUND */
+.hero { isolation: isolate; }
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+
+/* LAYOUT AND ACCESSIBILITY */
+header { background:#0b4f30; text-align:center; padding:12px; font-size:22px; font-weight:bold; }
+nav a[aria-current="page"] { background:#075b35; text-decoration:underline; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline:3px solid #ffbf00; outline-offset:2px; }
+main > section { min-height:70vh; }
+.panel { background:#fff; color:#222; max-width:800px; margin:20px auto; padding:20px; text-align:left; font:16px/1.6 Arial,sans-serif; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,.3); overflow-wrap:anywhere; }
+.panel a { color:#075b35; text-decoration:underline; }
+.columns { columns:2 260px; column-gap:30px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr)); gap:20px; }
+.card-link { text-decoration:none; display:block; }
+.card p, .card h3, .login-box label, .contact-box label, .contact-sub { font-size:16px; }
+table { width:100%; border-collapse:collapse; } th,td { border:1px solid #555; padding:6px; text-align:left; }
+.chart { width:100%; height:auto; }
+.right { text-align:right; }
+.panel input, .panel textarea { display:block; width:100%; padding:8px; border:1px solid #555; font-size:16px; }
+.panel button { margin-top:12px; padding:10px 24px; background:#137849; color:#fff; border:0; font-size:16px; }
+@media(max-width:800px){ nav { justify-content:center; gap:8px; } .columns { columns:1; } .about p { font-size:18px; } }
+main > section { display:flex; flex-direction:column; justify-content:center; align-items:center; }
+main > section.about { justify-content:space-between; }
+main > section .card-container, main > section .banner, main > section .grid, main > section .panel { width:100%; }
+main > section.hero { justify-content:flex-start; align-items:stretch; }
+/* FULL SCREEN, NO WHITE EDGES */
+html, body { margin:0; padding:0; background:#0b4f30; }
+body { min-height:100vh; display:flex; flex-direction:column; }
+main { flex:1; display:flex; flex-direction:column; }
+main > section { flex:1; width:100%; box-sizing:border-box; }
+footer { text-align:center; }
